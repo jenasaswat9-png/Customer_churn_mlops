@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/KIIT/Downloads/churn_new/customer_churn_mlops/mlruns/0/models/m-9b985256866b4cb59646e7cbcc0b59b3/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-9b985256866b4cb59646e7cbcc0b59b3
+model_size_bytes: 3902
+model_uuid: m-9b985256866b4cb59646e7cbcc0b59b3
+prompts: null
+run_id: 66596a752fa2406095ce9aab9b9ab739
+utc_time_created: '2026-03-13 18:31:42.317480'
